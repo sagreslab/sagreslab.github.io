@@ -19,13 +19,13 @@ Congratulations to Pedro Rodrigues and António Mangueira, who have successfully
 A big congratulations to Pedro and António for their hard work and achievements! We wish them all the best in their future professional and academic endeavours.
 
 <div>
-    <img src="/images/news/graduations/2026-11-24-antonio-mangueira.jpg"
+    <img src="/images/news/graduations/2026-11-24-pedro-rodrigues.jpg"
          alt="annual bbq"
          style="width:50%; border-radius:8px;">
 </div>
 
 <div>
-    <img src="/images/news/graduations/2026-11-24-pedro-rodrigues.jpg"
+    <img src="/images/news/graduations/2026-11-24-antonio-mangueira.jpg"
          alt="annual bbq"
          style="width:50%; border-radius:8px;">
 </div>
