@@ -18,10 +18,10 @@ We are allways looking for new students and researchers to join our group! Drop 
 {% include list.html data="members" component="portrait" filter="role == 'msc' and group != 'alumni'" sort_by="joined"%}
 
 
-{% include section.html %}
-{% include figure.html image="images/group_photo.jpg" width="85%" %}
-
-
+<div class="photo-grid">
+  {% include figure.html image="images/members/2024-05-05-lab2market.jpg" width="100%" %}
+  {% include figure.html image="images/members/2026-12-14-christmas-lunch-2.jpg" width="100%" %}
+</div>
 
 
 {% include section.html %}
